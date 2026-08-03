@@ -1,0 +1,32 @@
+.tableHeader, .tableData{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 40rem;
+    gap: 2rem;
+    text-align: center;
+    border-bottom: 1px solid #fafafa;
+}
+
+.tableHeader h4, .tableData p{
+    padding: 0.5rem 0;
+    margin: 0.5rem 0;
+    flex: 1;
+}
+
+.bmiTable{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bmiResult, .bmiResult span{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.bmiInfo, .bmiInfo span {
+    font-weight: bold;
+    font-size: 2rem;
+}

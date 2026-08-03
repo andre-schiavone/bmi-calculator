@@ -1,0 +1,64 @@
+.title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.title h2 {
+    font-size: 3rem;
+}
+
+.title i {
+    font-size: 2.5rem;
+}
+
+.imcForm {
+    height: 100%;
+    width: 100%;
+}
+
+.formInputs {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.inputField {
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+    gap: 0.25rem;
+}
+
+.inputField input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #fafafa;
+    width: 3rem;
+}
+
+.units{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.units label{
+    display: flex;
+    gap: 0.5rem;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
