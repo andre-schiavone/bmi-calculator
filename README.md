@@ -4,7 +4,10 @@ A simple and responsive BMI (Body Mass Index) Calculator built with **React**. T
 
 ## Preview
 
-> Add screenshots or a GIF of the application here.
+<img width="1919" height="949" alt="image" src="https://github.com/user-attachments/assets/d7e267be-6446-4c06-86e0-89411cff9ae0" />
+<img width="1919" height="952" alt="image" src="https://github.com/user-attachments/assets/e94e9542-b7e2-411a-a9cd-a2e1a5c9da5a" />
+<img width="1918" height="949" alt="image" src="https://github.com/user-attachments/assets/16734652-4297-405c-9923-192d9cc0a18e" />
+
 
 ---
 
