@@ -1,6 +1,6 @@
 # BMI Calculator
 
-A simple and responsive BMI (Body Mass Index) Calculator built with **React**. The application allows users to calculate their BMI using either the **Metric** (meters/kilograms) or **Imperial** (inches/pounds) measurement system and instantly displays the corresponding BMI category.
+A simple BMI (Body Mass Index) Calculator built with **React**. The application allows users to calculate their BMI using either the **Metric** (meters/kilograms) or **Imperial** (inches/pounds) measurement system and instantly displays the corresponding BMI category.
 
 ## Preview
 
@@ -20,7 +20,6 @@ A simple and responsive BMI (Body Mass Index) Calculator built with **React**. T
 * Controlled form components using React state
 * Switch between calculator and results screen
 * Reset calculation and perform a new one
-* Responsive and clean interface
 
 ---
 
